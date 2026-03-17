@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kazu — Politique de Confidentialité</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; background: #faf9ff; line-height: 1.7; padding: 24px; max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 28px; margin-bottom: 8px; color: #D4845A; }
+    h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #1a1a2e; }
+    p, li { font-size: 15px; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    .date { font-size: 13px; color: #888; margin-bottom: 24px; }
+    .legal-info { background: #f5f0eb; border-radius: 12px; padding: 16px 20px; margin-bottom: 24px; font-size: 14px; }
+    .legal-info strong { display: block; margin-bottom: 4px; }
+    a { color: #D4845A; }
+  </style>
+</head>
+<body>
+  <h1>Politique de Confidentialité</h1>
+  <p class="date">Dernière mise à jour : 17 mars 2026</p>
+
+  <div class="legal-info">
+    <strong>Éditeur de l'application</strong>
+    Anthony BOCCA — Entrepreneur individuel<br>
+    SIRET : 832 301 550 00030<br>
+    1898 Route de Cognas, 06340 Cantaron, France<br>
+    <a href="mailto:contact@kazu-app.com">contact@kazu-app.com</a>
+  </div>
+
+  <p>Kazu (« l'Application ») est éditée par Anthony BOCCA, entrepreneur individuel. Cette politique explique comment nous collectons, utilisons et protégeons vos données personnelles conformément au Règlement Général sur la Protection des Données (RGPD) et aux lois applicables.</p>
+
+  <h2>1. Données collectées</h2>
+  <p>L'Application peut collecter les données suivantes, stockées localement sur votre appareil :</p>
+  <ul>
+    <li><strong>Prénom</strong> — pour personnaliser vos messages</li>
+    <li><strong>Humeur quotidienne</strong> — score de 1 à 10 pour adapter le contenu</li>
+    <li><strong>Traits de personnalité</strong> — choisis lors de la configuration de votre profil</li>
+    <li><strong>Défi du jour</strong> (Premium) — texte libre décrivant votre défi quotidien</li>
+    <li><strong>Favoris et historique</strong> — vos affirmations sauvegardées et statistiques d'utilisation</li>
+  </ul>
+
+  <h2>2. Stockage des données</h2>
+  <p>Toutes vos données sont stockées <strong>localement sur votre appareil</strong> via AsyncStorage et Expo SecureStore (pour les données sensibles). Aucune donnée n'est envoyée à nos serveurs.</p>
+
+  <h2>3. Utilisation de l'intelligence artificielle</h2>
+  <p>Si vous activez les fonctionnalités IA (Premium), les données suivantes peuvent être envoyées à l'API OpenAI pour générer des messages personnalisés :</p>
+  <ul>
+    <li>Votre prénom</li>
+    <li>Votre humeur du jour</li>
+    <li>Vos traits de personnalité</li>
+    <li>Le texte de votre défi du jour</li>
+  </ul>
+  <p>Ces données sont envoyées de manière ponctuelle et ne sont <strong>pas stockées par OpenAI</strong> au-delà du traitement de la requête (conformément à leur politique API). Vous pouvez désactiver l'IA à tout moment dans <strong>Réglages &gt; Utiliser l'IA</strong>.</p>
+  <p>Un consentement explicite vous est demandé avant la première utilisation des fonctionnalités IA.</p>
+
+  <h2>4. Partage des données</h2>
+  <p>Nous ne vendons, ne louons et ne partageons aucune donnée personnelle avec des tiers, à l'exception du traitement IA décrit ci-dessus (lorsque vous l'activez explicitement).</p>
+
+  <h2>5. Sécurité</h2>
+  <p>Les données sensibles (profil, préférences) sont chiffrées via Expo SecureStore, qui utilise le Keychain iOS. Les données non sensibles (statistiques, favoris) sont stockées via AsyncStorage.</p>
+
+  <h2>6. Vos droits (RGPD)</h2>
+  <p>Conformément au RGPD, vous disposez des droits suivants :</p>
+  <ul>
+    <li><strong>Droit d'accès</strong> — consulter vos données dans l'application (Profil)</li>
+    <li><strong>Droit de rectification</strong> — modifier vos informations à tout moment</li>
+    <li><strong>Droit à l'effacement</strong> — supprimer toutes vos données via Réglages &gt; Supprimer mes données</li>
+    <li><strong>Droit à la portabilité</strong> — vos données étant stockées localement, elles sont déjà en votre possession</li>
+    <li><strong>Droit d'opposition</strong> — désactiver l'IA ou supprimer l'application</li>
+  </ul>
+
+  <h2>7. Données des mineurs</h2>
+  <p>L'Application est destinée aux personnes de 12 ans et plus. Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 12 ans.</p>
+
+  <h2>8. Cookies et trackers</h2>
+  <p>L'Application n'utilise aucun cookie, tracker, ni outil d'analyse tiers.</p>
+
+  <h2>9. Modifications</h2>
+  <p>Nous pouvons mettre à jour cette politique. Toute modification significative sera notifiée dans l'application. La date de dernière mise à jour figure en haut de ce document.</p>
+
+  <h2>10. Contact</h2>
+  <p>Pour toute question relative à vos données personnelles :</p>
+  <p>Anthony BOCCA<br>
+  <a href="mailto:contact@kazu-app.com">contact@kazu-app.com</a></p>
+</body>
+</html>
